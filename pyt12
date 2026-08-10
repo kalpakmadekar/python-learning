@@ -1,7 +1,7 @@
 fruits = ["mango","orange","banana","apple"]
 
 print("====== Welcome to fruits shop ======")
-print("Oragnil list:", fruits)
+print("Original list:", fruits)
 
 fruits.append("grapes")
 
