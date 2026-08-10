@@ -1,0 +1,75 @@
+print("====== Bank Management System ======")
+
+customers=["rahul","amit","sarang"]
+balance=[15000,5000,25000]
+
+def show_customers():
+    
+    for i in range(len(customers)):
+        print(customers[i],"-",balance[i])
+        
+    print("\nTotal customers=",len(customers))
+    
+show_customers()
+
+customers.append("kalpak")
+balance.append(30000)
+
+customers.insert(1,"rohit")
+balance.insert(1,12000)
+
+customers.remove("amit")
+balance.remove(5000)
+
+customers.pop()
+balance.pop()
+
+print("\n====== Updated customers list ======")
+
+for i in range(len(customers)):
+    print(customers[i],"-",balance[i])
+    
+print("\n====== Balance catagery ======")
+
+for b in balance:
+    
+    if b >= 25000:
+        print(b,"-> Rich")
+        
+    elif b >= 10000:
+        print(b,"-> Average")
+        
+    else:
+        print(b,"-> Low")
+        
+choice = input("Do you want to check balance? (yes/no):") 
+
+while choice == "yes":
+    
+    amount = int(input("Enter amount:"))
+    
+    if amount > 0:
+        print("Amount enterted:", amount)
+        
+        if amount >= 10000:
+            print("large transaction")
+            
+        else:
+            print("normal trensaction")
+            
+    else:
+        print("invalid amount")
+        
+    choice=input("\nDo you want to check balance? (yes/no):")
+    
+else:
+    print("Thank you")    
+
+
+                    
+            
+                             
+        
+    
+            
+    
