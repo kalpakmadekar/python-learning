@@ -29,7 +29,7 @@ print("\n====== Updated customers list ======")
 for i in range(len(customers)):
     print(customers[i],"-",balance[i])
     
-print("\n====== Balance catagery ======")
+print("\n====== Balance categery ======")
 
 for b in balance:
     
@@ -49,13 +49,13 @@ while choice == "yes":
     amount = int(input("Enter amount:"))
     
     if amount > 0:
-        print("Amount enterted:", amount)
+        print("Amount entered:", amount)
         
         if amount >= 10000:
             print("large transaction")
             
         else:
-            print("normal trensaction")
+            print("normal transaction")
             
     else:
         print("invalid amount")
