@@ -29,7 +29,7 @@ print("\n====== Updated customers list ======")
 for i in range(len(customers)):
     print(customers[i],"-",balance[i])
     
-print("\n====== Balance categery ======")
+print("\n====== Balance category ======")
 
 for b in balance:
     
