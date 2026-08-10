@@ -1,0 +1,41 @@
+print("====== Hotal management system ======")
+
+guests = ["Rahul", "Amit", "Sarang"]
+room_price = [2000, 3500, 1500]
+
+for i in range(len(guests)):
+    print(guests[i],"-",room_price[i])
+    
+print("\nTotal guests =",len("guests"))
+
+guests.append("kalpak")
+room_price.append(5000)
+
+guests.insert(1,"rohit")
+room_price.insert(1,2500)
+
+guests.remove("Amit")
+room_price.remove(3500)
+
+guests.pop()
+room_price.pop()
+
+room_price.sort()
+
+print("\n====== upgrade list ======")
+
+for i in range(len(guests)):
+    print(guests[i],"-",room_price[i])
+    
+print("\n====== Room range category ======")
+
+for R in room_price:
+    
+    if R >= 4000:
+        print(R,"-> Luxury")
+        
+    elif R >= 2000:
+        print(R,"-> Premium")
+        
+    else:
+        print(R,"-> Budget")                   

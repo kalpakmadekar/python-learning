@@ -1,0 +1,19 @@
+fruits = ["mango","orange","banana","apple"]
+
+print("====== Welcome to fruits shop ======")
+print("Oragnil list:", fruits)
+
+fruits.append("grapes")
+
+fruits.insert(1,"coconut")
+
+fruits.remove("banana")
+
+fruits.pop()
+
+fruits.sort()
+
+fruits.reverse()
+
+print("\n ====== final list ======")
+print(fruits)
