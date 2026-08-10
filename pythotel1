@@ -1,4 +1,4 @@
-print("====== Hotal management system ======")
+print("====== Hotel management system ======")
 
 guests = ["Rahul", "Amit", "Sarang"]
 room_price = [2000, 3500, 1500]
@@ -6,7 +6,7 @@ room_price = [2000, 3500, 1500]
 for i in range(len(guests)):
     print(guests[i],"-",room_price[i])
     
-print("\nTotal guests =",len("guests"))
+print("\nTotal guests =",len(guests))
 
 guests.append("kalpak")
 room_price.append(5000)
